@@ -1,0 +1,5 @@
+{
+  "name": "TECH AYAN AI Image Generator",
+  "description": "An elite, production-grade AI Image Generation SaaS platform built with React.js. It features user and admin dashboards, credit-based usage, and direct image generation powered by Gemini.",
+  "requestFramePermissions": []
+}
